@@ -1,0 +1,9 @@
+# Downloaded source checkpoints and exported OpenVINO/NPU artifacts are too large for git.
+qwen3-4b-base/
+qwen3-4b-npu-int4-static/
+export_model.py
+
+# Python/runtime cache.
+__pycache__/
+*.py[cod]
+.venv/
